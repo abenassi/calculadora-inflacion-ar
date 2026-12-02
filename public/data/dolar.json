@@ -4,11 +4,11 @@
     {
       "id": "dolar_oficial",
       "organismo": "BCRA",
-      "rango": "2010-06/2026-11"
+      "rango": "2010-06/2026-12"
     }
   ],
   "unidad": "pesos_por_usd",
-  "actualizado": "2026-12-01T02:30:43.864Z",
+  "actualizado": "2026-12-02T10:58:15.105Z",
   "datos": [
     {
       "mes": "2010-06",
@@ -801,6 +801,10 @@
     {
       "mes": "2026-11",
       "valor": 1632.57
+    },
+    {
+      "mes": "2026-12",
+      "valor": 1641.58
     }
   ]
 }
