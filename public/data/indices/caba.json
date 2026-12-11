@@ -8,7 +8,7 @@
       "organismo": "Instituto de Estadística y Censos de la Ciudad de Buenos Aires (IDECBA)",
       "organismoCorto": "IDECBA",
       "url": "https://www.estadisticaciudad.gob.ar/",
-      "rango": "2012-07/2026-10",
+      "rango": "2012-07/2026-11",
       "etiqueta": {
         "corta": "IPCBA del IDECBA",
         "larga": "el Índice de Precios al Consumidor de la Ciudad de Buenos Aires (IPCBA)",
@@ -16,17 +16,17 @@
       }
     }
   ],
-  "ultimo_oficial": "2026-10",
-  "actualizado": "2026-11-07T14:08:41.149Z",
+  "ultimo_oficial": "2026-11",
+  "actualizado": "2026-12-11T05:57:33.355Z",
   "datos": [
     {
       "mes": "2012-07",
-      "indice": 6.436387689880368,
+      "indice": 6.43638768988037,
       "origen": "idecba"
     },
     {
       "mes": "2012-08",
-      "indice": 6.585092626209653,
+      "indice": 6.58509262620965,
       "origen": "idecba"
     },
     {
@@ -36,72 +36,72 @@
     },
     {
       "mes": "2012-10",
-      "indice": 6.782213123204288,
+      "indice": 6.78221312320429,
       "origen": "idecba"
     },
     {
       "mes": "2012-11",
-      "indice": 6.922848799422683,
+      "indice": 6.92284879942268,
       "origen": "idecba"
     },
     {
       "mes": "2012-12",
-      "indice": 7.059449845585632,
+      "indice": 7.05944984558563,
       "origen": "idecba"
     },
     {
       "mes": "2013-01",
-      "indice": 7.221411423525667,
+      "indice": 7.22141142352567,
       "origen": "idecba"
     },
     {
       "mes": "2013-02",
-      "indice": 7.300374897467962,
+      "indice": 7.30037489746796,
       "origen": "idecba"
     },
     {
       "mes": "2013-03",
-      "indice": 7.413344539020443,
+      "indice": 7.41334453902044,
       "origen": "idecba"
     },
     {
       "mes": "2013-04",
-      "indice": 7.562049475349728,
+      "indice": 7.56204947534973,
       "origen": "idecba"
     },
     {
       "mes": "2013-05",
-      "indice": 7.675019116902209,
+      "indice": 7.67501911690221,
       "origen": "idecba"
     },
     {
       "mes": "2013-06",
-      "indice": 7.819689423176049,
+      "indice": 7.81968942317605,
       "origen": "idecba"
     },
     {
       "mes": "2013-07",
-      "indice": 8.011622538670826,
+      "indice": 8.01162253867083,
       "origen": "idecba"
     },
     {
       "mes": "2013-08",
-      "indice": 8.178195122388514,
+      "indice": 8.17819512238851,
       "origen": "idecba"
     },
     {
       "mes": "2013-09",
-      "indice": 8.352836966217094,
+      "indice": 8.35283696621709,
       "origen": "idecba"
     },
     {
       "mes": "2013-10",
-      "indice": 8.536700821600979,
+      "indice": 8.53670082160098,
       "origen": "idecba"
     },
     {
       "mes": "2013-11",
-      "indice": 8.739585075817677,
+      "indice": 8.73958507581768,
       "origen": "idecba"
     },
     {
@@ -111,37 +111,37 @@
     },
     {
       "mes": "2014-01",
-      "indice": 9.366105485856181,
+      "indice": 9.36610548585618,
       "origen": "idecba"
     },
     {
       "mes": "2014-02",
-      "indice": 9.775908624345028,
+      "indice": 9.77590862434503,
       "origen": "idecba"
     },
     {
       "mes": "2014-03",
-      "indice": 10.132685196390872,
+      "indice": 10.1326851963909,
       "origen": "idecba"
     },
     {
       "mes": "2014-04",
-      "indice": 10.449115467882258,
+      "indice": 10.4491154678823,
       "origen": "idecba"
     },
     {
       "mes": "2014-05",
-      "indice": 10.709637294319611,
+      "indice": 10.7096372943196,
       "origen": "idecba"
     },
     {
       "mes": "2014-06",
-      "indice": 10.959784357757249,
+      "indice": 10.9597843577572,
       "origen": "idecba"
     },
     {
       "mes": "2014-07",
-      "indice": 11.203591288250612,
+      "indice": 11.2035912882506,
       "origen": "idecba"
     },
     {
@@ -151,197 +151,197 @@
     },
     {
       "mes": "2014-09",
-      "indice": 11.71598930529222,
+      "indice": 11.7159893052922,
       "origen": "idecba"
     },
     {
       "mes": "2014-10",
-      "indice": 11.941928588397182,
+      "indice": 11.9419285883972,
       "origen": "idecba"
     },
     {
       "mes": "2014-11",
-      "indice": 12.159798611391253,
+      "indice": 12.1597986113913,
       "origen": "idecba"
     },
     {
       "mes": "2014-12",
-      "indice": 12.33674595810866,
+      "indice": 12.3367459581087,
       "origen": "idecba"
     },
     {
       "mes": "2015-01",
-      "indice": 12.578247385713196,
+      "indice": 12.5782473857132,
       "origen": "idecba"
     },
     {
       "mes": "2015-02",
-      "indice": 12.760958489652667,
+      "indice": 12.7609584896527,
       "origen": "idecba"
     },
     {
       "mes": "2015-03",
-      "indice": 12.973064755424673,
+      "indice": 12.9730647554247,
       "origen": "idecba"
     },
     {
       "mes": "2015-04",
-      "indice": 13.280273015360756,
+      "indice": 13.2802730153608,
       "origen": "idecba"
     },
     {
       "mes": "2015-05",
-      "indice": 13.574224633686086,
+      "indice": 13.5742246336861,
       "origen": "idecba"
     },
     {
       "mes": "2015-06",
-      "indice": 13.757512113347765,
+      "indice": 13.7575121133478,
       "origen": "idecba"
     },
     {
       "mes": "2015-07",
-      "indice": 14.038207090062349,
+      "indice": 14.0382070900623,
       "origen": "idecba"
     },
     {
       "mes": "2015-08",
-      "indice": 14.295270662166462,
+      "indice": 14.2952706621665,
       "origen": "idecba"
     },
     {
       "mes": "2015-09",
-      "indice": 14.532161083993348,
+      "indice": 14.5321610839933,
       "origen": "idecba"
     },
     {
       "mes": "2015-10",
-      "indice": 14.77942626881995,
+      "indice": 14.77942626882,
       "origen": "idecba"
     },
     {
       "mes": "2015-11",
-      "indice": 15.068190505645424,
+      "indice": 15.0681905056454,
       "origen": "idecba"
     },
     {
       "mes": "2015-12",
-      "indice": 15.658399245184917,
+      "indice": 15.6583992451849,
       "origen": "idecba"
     },
     {
       "mes": "2016-01",
-      "indice": 16.30624555694506,
+      "indice": 16.3062455569451,
       "origen": "idecba"
     },
     {
       "mes": "2016-02",
-      "indice": 16.953515492982998,
+      "indice": 16.953515492983,
       "origen": "idecba"
     },
     {
       "mes": "2016-03",
-      "indice": 17.516058197856573,
+      "indice": 17.5160581978566,
       "origen": "idecba"
     },
     {
       "mes": "2016-04",
-      "indice": 18.662469509325373,
+      "indice": 18.6624695093254,
       "origen": "idecba"
     },
     {
       "mes": "2016-05",
-      "indice": 19.60196193652202,
+      "indice": 19.601961936522,
       "origen": "idecba"
     },
     {
       "mes": "2016-06",
-      "indice": 20.233669728060384,
+      "indice": 20.2336697280604,
       "origen": "idecba"
     },
     {
       "mes": "2016-07",
-      "indice": 20.66998614977073,
+      "indice": 20.6699861497707,
       "origen": "idecba"
     },
     {
       "mes": "2016-08",
-      "indice": 20.51321195333055,
+      "indice": 20.5132119533306,
       "origen": "idecba"
     },
     {
       "mes": "2016-09",
-      "indice": 20.788719548545277,
+      "indice": 20.7887195485453,
       "origen": "idecba"
     },
     {
       "mes": "2016-10",
-      "indice": 21.39160855397331,
+      "indice": 21.3916085539733,
       "origen": "idecba"
     },
     {
       "mes": "2016-11",
-      "indice": 21.815244709795113,
+      "indice": 21.8152447097951,
       "origen": "idecba"
     },
     {
       "mes": "2016-12",
-      "indice": 22.086141299232185,
+      "indice": 22.0861412992322,
       "origen": "idecba"
     },
     {
       "mes": "2017-01",
-      "indice": 22.503437322109715,
+      "indice": 22.5034373221097,
       "origen": "idecba"
     },
     {
       "mes": "2017-02",
-      "indice": 22.98816930448541,
+      "indice": 22.9881693044854,
       "origen": "idecba"
     },
     {
       "mes": "2017-03",
-      "indice": 23.652154136467338,
+      "indice": 23.6521541364673,
       "origen": "idecba"
     },
     {
       "mes": "2017-04",
-      "indice": 24.15244826334261,
+      "indice": 24.1524482633426,
       "origen": "idecba"
     },
     {
       "mes": "2017-05",
-      "indice": 24.589341060775165,
+      "indice": 24.5893410607752,
       "origen": "idecba"
     },
     {
       "mes": "2017-06",
-      "indice": 24.965138031653822,
+      "indice": 24.9651380316538,
       "origen": "idecba"
     },
     {
       "mes": "2017-07",
-      "indice": 25.405489083419614,
+      "indice": 25.4054890834196,
       "origen": "idecba"
     },
     {
       "mes": "2017-08",
-      "indice": 25.818174100519492,
+      "indice": 25.8181741005195,
       "origen": "idecba"
     },
     {
       "mes": "2017-09",
-      "indice": 26.227400863286135,
+      "indice": 26.2274008632861,
       "origen": "idecba"
     },
     {
       "mes": "2017-10",
-      "indice": 26.629711117386293,
+      "indice": 26.6297111173863,
       "origen": "idecba"
     },
     {
       "mes": "2017-11",
-      "indice": 26.96631453915491,
+      "indice": 26.9663145391549,
       "origen": "idecba"
     },
     {
@@ -356,57 +356,57 @@
     },
     {
       "mes": "2018-02",
-      "indice": 29.040114387654018,
+      "indice": 29.040114387654,
       "origen": "idecba"
     },
     {
       "mes": "2018-03",
-      "indice": 29.659141913303845,
+      "indice": 29.6591419133038,
       "origen": "idecba"
     },
     {
       "mes": "2018-04",
-      "indice": 30.559440791390447,
+      "indice": 30.5594407913904,
       "origen": "idecba"
     },
     {
       "mes": "2018-05",
-      "indice": 31.270112056871103,
+      "indice": 31.2701120568711,
       "origen": "idecba"
     },
     {
       "mes": "2018-06",
-      "indice": 32.41364148972886,
+      "indice": 32.4136414897289,
       "origen": "idecba"
     },
     {
       "mes": "2018-07",
-      "indice": 33.28569795742735,
+      "indice": 33.2856979574274,
       "origen": "idecba"
     },
     {
       "mes": "2018-08",
-      "indice": 34.50127435556093,
+      "indice": 34.5012743555609,
       "origen": "idecba"
     },
     {
       "mes": "2018-09",
-      "indice": 36.57565057978225,
+      "indice": 36.5756505797822,
       "origen": "idecba"
     },
     {
       "mes": "2018-10",
-      "indice": 38.50247461911869,
+      "indice": 38.5024746191187,
       "origen": "idecba"
     },
     {
       "mes": "2018-11",
-      "indice": 39.57741534103388,
+      "indice": 39.5774153410339,
       "origen": "idecba"
     },
     {
       "mes": "2018-12",
-      "indice": 40.519789646841566,
+      "indice": 40.5197896468416,
       "origen": "idecba"
     },
     {
@@ -416,57 +416,57 @@
     },
     {
       "mes": "2019-02",
-      "indice": 43.48408998614977,
+      "indice": 43.4840899861498,
       "origen": "idecba"
     },
     {
       "mes": "2019-03",
-      "indice": 45.21725178282482,
+      "indice": 45.2172517828248,
       "origen": "idecba"
     },
     {
       "mes": "2019-04",
-      "indice": 46.88931775294597,
+      "indice": 46.889317752946,
       "origen": "idecba"
     },
     {
       "mes": "2019-05",
-      "indice": 48.36138134746146,
+      "indice": 48.3613813474615,
       "origen": "idecba"
     },
     {
       "mes": "2019-06",
-      "indice": 49.697996647258414,
+      "indice": 49.6979966472584,
       "origen": "idecba"
     },
     {
       "mes": "2019-07",
-      "indice": 50.79541602233965,
+      "indice": 50.7954160223397,
       "origen": "idecba"
     },
     {
       "mes": "2019-08",
-      "indice": 52.519355807459405,
+      "indice": 52.5193558074594,
       "origen": "idecba"
     },
     {
       "mes": "2019-09",
-      "indice": 55.159732990887534,
+      "indice": 55.1597329908875,
       "origen": "idecba"
     },
     {
       "mes": "2019-10",
-      "indice": 56.684823151846025,
+      "indice": 56.684823151846,
       "origen": "idecba"
     },
     {
       "mes": "2019-11",
-      "indice": 58.95459074589536,
+      "indice": 58.9545907458954,
       "origen": "idecba"
     },
     {
       "mes": "2019-12",
-      "indice": 61.00937019556165,
+      "indice": 61.0093701955617,
       "origen": "idecba"
     },
     {
@@ -476,52 +476,52 @@
     },
     {
       "mes": "2020-02",
-      "indice": 63.64974737898977,
+      "indice": 63.6497473789898,
       "origen": "idecba"
     },
     {
       "mes": "2020-03",
-      "indice": 65.39731856872001,
+      "indice": 65.39731856872,
       "origen": "idecba"
     },
     {
       "mes": "2020-04",
-      "indice": 66.68378918068498,
+      "indice": 66.683789180685,
       "origen": "idecba"
     },
     {
       "mes": "2020-05",
-      "indice": 67.32414260805643,
+      "indice": 67.3241426080564,
       "origen": "idecba"
     },
     {
       "mes": "2020-06",
-      "indice": 68.27804442830825,
+      "indice": 68.2780444283082,
       "origen": "idecba"
     },
     {
       "mes": "2020-07",
-      "indice": 69.37949843344494,
+      "indice": 69.3794984334449,
       "origen": "idecba"
     },
     {
       "mes": "2020-08",
-      "indice": 71.05156440356609,
+      "indice": 71.0515644035661,
       "origen": "idecba"
     },
     {
       "mes": "2020-09",
-      "indice": 72.64409052402274,
+      "indice": 72.6440905240227,
       "origen": "idecba"
     },
     {
       "mes": "2020-10",
-      "indice": 74.44468828019595,
+      "indice": 74.4446882801959,
       "origen": "idecba"
     },
     {
       "mes": "2020-11",
-      "indice": 76.71560862568971,
+      "indice": 76.7156086256897,
       "origen": "idecba"
     },
     {
@@ -541,57 +541,57 @@
     },
     {
       "mes": "2021-03",
-      "indice": 88.31286453220739,
+      "indice": 88.3128645322074,
       "origen": "idecba"
     },
     {
       "mes": "2021-04",
-      "indice": 91.86737361105509,
+      "indice": 91.8673736110551,
       "origen": "idecba"
     },
     {
       "mes": "2021-05",
-      "indice": 95.17865213513161,
+      "indice": 95.1786521351316,
       "origen": "idecba"
     },
     {
       "mes": "2021-06",
-      "indice": 98.23344346282624,
+      "indice": 98.2334434628262,
       "origen": "idecba"
     },
     {
       "mes": "2021-07",
-      "indice": 101.12800233974745,
+      "indice": 101.128002339747,
       "origen": "idecba"
     },
     {
       "mes": "2021-08",
-      "indice": 104.0773169102783,
+      "indice": 104.077316910278,
       "origen": "idecba"
     },
     {
       "mes": "2021-09",
-      "indice": 107.60127807584904,
+      "indice": 107.601278075849,
       "origen": "idecba"
     },
     {
       "mes": "2021-10",
-      "indice": 111.57365955329648,
+      "indice": 111.573659553296,
       "origen": "idecba"
     },
     {
       "mes": "2021-11",
-      "indice": 114.3731164360536,
+      "indice": 114.373116436054,
       "origen": "idecba"
     },
     {
       "mes": "2021-12",
-      "indice": 118.76509943926742,
+      "indice": 118.765099439267,
       "origen": "idecba"
     },
     {
       "mes": "2022-01",
-      "indice": 123.54671243069284,
+      "indice": 123.546712430693,
       "origen": "idecba"
     },
     {
@@ -877,6 +877,11 @@
     {
       "mes": "2026-10",
       "indice": 2695,
+      "origen": "idecba"
+    },
+    {
+      "mes": "2026-11",
+      "indice": 2738.69,
       "origen": "idecba"
     }
   ]
