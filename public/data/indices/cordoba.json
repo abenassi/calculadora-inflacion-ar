@@ -8,7 +8,7 @@
       "organismo": "Dirección General de Estadística y Censos de la Provincia de Córdoba",
       "organismoCorto": "DGEyC Córdoba",
       "url": "https://estadistica.cba.gov.ar/",
-      "rango": "1968-01/2026-10",
+      "rango": "1968-01/2026-11",
       "etiqueta": {
         "corta": "IPC de Córdoba",
         "larga": "el IPC de la Provincia de Córdoba",
@@ -16,8 +16,8 @@
       }
     }
   ],
-  "ultimo_oficial": "2026-10",
-  "actualizado": "2026-11-13T19:50:10.591Z",
+  "ultimo_oficial": "2026-11",
+  "actualizado": "2026-12-16T21:12:23.841Z",
   "datos": [
     {
       "mes": "1968-01",
@@ -3547,6 +3547,11 @@
     {
       "mes": "2026-10",
       "indice": 136.11822523,
+      "origen": "dgeyc-cordoba"
+    },
+    {
+      "mes": "2026-11",
+      "indice": 138.0976289,
       "origen": "dgeyc-cordoba"
     }
   ]
