@@ -8,7 +8,7 @@
       "organismo": "Instituto Nacional de Estadística y Censos (INDEC)",
       "organismoCorto": "INDEC Cuyo",
       "url": "https://www.indec.gob.ar/",
-      "rango": "2016-12/2026-10",
+      "rango": "2016-12/2026-11",
       "etiqueta": {
         "corta": "IPC Región Cuyo del INDEC",
         "larga": "el IPC de la Región Cuyo del INDEC",
@@ -16,8 +16,8 @@
       }
     }
   ],
-  "ultimo_oficial": "2026-10",
-  "actualizado": "2026-11-16T22:16:05.906Z",
+  "ultimo_oficial": "2026-11",
+  "actualizado": "2026-12-16T05:59:38.919Z",
   "datos": [
     {
       "mes": "2016-12",
@@ -612,6 +612,11 @@
     {
       "mes": "2026-10",
       "indice": 12882.1531,
+      "origen": "indec-cuyo"
+    },
+    {
+      "mes": "2026-11",
+      "indice": 13091.1246,
       "origen": "indec-cuyo"
     }
   ]

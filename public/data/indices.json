@@ -10,7 +10,7 @@
         "INDEC"
       ],
       "primerMes": "1990-01",
-      "ultimoOficial": "2026-10"
+      "ultimoOficial": "2026-11"
     },
     {
       "slug": "caba",
@@ -125,7 +125,7 @@
         "INDEC Gran Buenos Aires"
       ],
       "primerMes": "2016-12",
-      "ultimoOficial": "2026-10"
+      "ultimoOficial": "2026-11"
     },
     {
       "slug": "pampeana",
@@ -137,7 +137,7 @@
         "INDEC Pampeana"
       ],
       "primerMes": "2016-12",
-      "ultimoOficial": "2026-10"
+      "ultimoOficial": "2026-11"
     },
     {
       "slug": "noroeste",
@@ -149,7 +149,7 @@
         "INDEC Noroeste"
       ],
       "primerMes": "2016-12",
-      "ultimoOficial": "2026-10"
+      "ultimoOficial": "2026-11"
     },
     {
       "slug": "noreste",
@@ -161,7 +161,7 @@
         "INDEC Noreste"
       ],
       "primerMes": "2016-12",
-      "ultimoOficial": "2026-10"
+      "ultimoOficial": "2026-11"
     },
     {
       "slug": "cuyo",
@@ -173,7 +173,7 @@
         "INDEC Cuyo"
       ],
       "primerMes": "2016-12",
-      "ultimoOficial": "2026-10"
+      "ultimoOficial": "2026-11"
     },
     {
       "slug": "patagonia",
@@ -185,8 +185,8 @@
         "INDEC Patagónica"
       ],
       "primerMes": "2016-12",
-      "ultimoOficial": "2026-10"
+      "ultimoOficial": "2026-11"
     }
   ],
-  "actualizado": "2026-12-11T05:57:36.133Z"
+  "actualizado": "2026-12-16T05:59:39.123Z"
 }

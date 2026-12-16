@@ -38,7 +38,7 @@
       "organismo": "Instituto Nacional de Estadística y Censos (INDEC)",
       "organismoCorto": "INDEC",
       "url": "https://www.indec.gob.ar/",
-      "rango": "2016-12/2026-10",
+      "rango": "2016-12/2026-11",
       "etiqueta": {
         "corta": "IPC del INDEC",
         "larga": "el IPC Nivel General Nacional del INDEC",
@@ -53,10 +53,6 @@
   },
   "rem": {
     "senda": [
-      {
-        "mes": "2026-11",
-        "tasaPct": 1.8
-      },
       {
         "mes": "2026-12",
         "tasaPct": 1.942886
@@ -90,8 +86,8 @@
     ],
     "organismo": "BCRA"
   },
-  "ultimo_oficial": "2026-10",
-  "actualizado": "2026-12-05T20:40:05.800Z",
+  "ultimo_oficial": "2026-11",
+  "actualizado": "2026-12-16T05:59:29.024Z",
   "datos": [
     {
       "mes": "1990-01",
@@ -2301,6 +2297,11 @@
     {
       "mes": "2026-10",
       "indice": 12785.9321,
+      "origen": "indec"
+    },
+    {
+      "mes": "2026-11",
+      "indice": 12980.678,
       "origen": "indec"
     }
   ]

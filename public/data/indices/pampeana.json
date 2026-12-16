@@ -8,7 +8,7 @@
       "organismo": "Instituto Nacional de Estadística y Censos (INDEC)",
       "organismoCorto": "INDEC Pampeana",
       "url": "https://www.indec.gob.ar/",
-      "rango": "2016-12/2026-10",
+      "rango": "2016-12/2026-11",
       "etiqueta": {
         "corta": "IPC Región Pampeana del INDEC",
         "larga": "el IPC de la Región Pampeana del INDEC",
@@ -16,8 +16,8 @@
       }
     }
   ],
-  "ultimo_oficial": "2026-10",
-  "actualizado": "2026-11-16T22:16:04.898Z",
+  "ultimo_oficial": "2026-11",
+  "actualizado": "2026-12-16T05:59:38.317Z",
   "datos": [
     {
       "mes": "2016-12",
@@ -612,6 +612,11 @@
     {
       "mes": "2026-10",
       "indice": 12783.6887,
+      "origen": "indec-pampeana"
+    },
+    {
+      "mes": "2026-11",
+      "indice": 12963.8374,
       "origen": "indec-pampeana"
     }
   ]

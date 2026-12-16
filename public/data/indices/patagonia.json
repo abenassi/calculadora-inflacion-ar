@@ -8,7 +8,7 @@
       "organismo": "Instituto Nacional de Estadística y Censos (INDEC)",
       "organismoCorto": "INDEC Patagónica",
       "url": "https://www.indec.gob.ar/",
-      "rango": "2016-12/2026-10",
+      "rango": "2016-12/2026-11",
       "etiqueta": {
         "corta": "IPC Región Patagónica del INDEC",
         "larga": "el IPC de la Región Patagónica del INDEC",
@@ -16,8 +16,8 @@
       }
     }
   ],
-  "ultimo_oficial": "2026-10",
-  "actualizado": "2026-11-16T22:16:06.399Z",
+  "ultimo_oficial": "2026-11",
+  "actualizado": "2026-12-16T05:59:39.122Z",
   "datos": [
     {
       "mes": "2016-12",
@@ -612,6 +612,11 @@
     {
       "mes": "2026-10",
       "indice": 12744.6152,
+      "origen": "indec-patagonia"
+    },
+    {
+      "mes": "2026-11",
+      "indice": 13019.5509,
       "origen": "indec-patagonia"
     }
   ]

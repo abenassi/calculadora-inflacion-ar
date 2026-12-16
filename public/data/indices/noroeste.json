@@ -8,7 +8,7 @@
       "organismo": "Instituto Nacional de Estadística y Censos (INDEC)",
       "organismoCorto": "INDEC Noroeste",
       "url": "https://www.indec.gob.ar/",
-      "rango": "2016-12/2026-10",
+      "rango": "2016-12/2026-11",
       "etiqueta": {
         "corta": "IPC Región Noroeste del INDEC",
         "larga": "el IPC de la Región Noroeste del INDEC",
@@ -16,8 +16,8 @@
       }
     }
   ],
-  "ultimo_oficial": "2026-10",
-  "actualizado": "2026-11-14T18:14:58.747Z",
+  "ultimo_oficial": "2026-11",
+  "actualizado": "2026-12-16T05:59:38.519Z",
   "datos": [
     {
       "mes": "2016-12",
@@ -612,6 +612,11 @@
     {
       "mes": "2026-10",
       "indice": 12841.1929,
+      "origen": "indec-noroeste"
+    },
+    {
+      "mes": "2026-11",
+      "indice": 12921.2854,
       "origen": "indec-noroeste"
     }
   ]
