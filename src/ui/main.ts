@@ -20,6 +20,7 @@ import {
 } from "../engine/adjust.js";
 import { comoSujeto } from "../engine/sujeto.js";
 import * as analytics from "./analytics.js";
+import { hoyEnBuenosAires, lineaProximoIpc, URL_REPORTE_INDEC } from "./proximo-ipc.js";
 import {
   aOrdinal,
   compararMeses,
@@ -1408,8 +1409,33 @@ async function iniciar(): Promise<void> {
 
   analytics.pageview();
   analytics.engancharClics();
+  pintarProximoIpc().catch((e: unknown) => console.error(e));
 
   calcular();
+}
+
+/**
+ * La línea "El IPC de {mes} sale el {fecha}. Recibilo por mail ese día" (ver `proximo-ipc.ts`).
+ * No frena el resto: si `proximo-ipc.json` no llega, la línea sale igual, sin fecha. Con nodos y
+ * no con innerHTML, como el resto de lo que viene del snapshot.
+ */
+async function pintarProximoIpc(): Promise<void> {
+  let datos: unknown = null;
+  try {
+    const r = await fetch(`${import.meta.env.BASE_URL}data/proximo-ipc.json`);
+    if (r.ok) datos = await r.json();
+    else console.warn(`proximo-ipc.json: HTTP ${r.status}; la línea sale sin fecha`);
+  } catch (e: unknown) {
+    console.warn("proximo-ipc.json no se pudo leer; la línea sale sin fecha", e);
+  }
+  const linea = lineaProximoIpc(datos, hoyEnBuenosAires());
+  const link = document.createElement("a");
+  link.href = URL_REPORTE_INDEC;
+  link.rel = "noopener";
+  link.textContent = linea.link;
+  const p = el("proximo-ipc");
+  p.replaceChildren(linea.antes, link, linea.despues);
+  p.hidden = false;
 }
 
 iniciar().catch((e: unknown) => {

@@ -11,6 +11,8 @@ import { readFileSync } from "node:fs";
 import { aMes, esMesValido, nombrarMes } from "../src/engine/mes.js";
 import { datoAtrasado } from "./frescura.js";
 
+const DIAS_SIN_FECHA = 3;
+
 const leer = <T>(archivo: string): T => JSON.parse(readFileSync(`public/data/${archivo}`, "utf8")) as T;
 
 const hoy = aMes(new Date().toISOString());
@@ -41,6 +43,20 @@ if (encuesta !== undefined) {
   } else {
     console.log(`REM al día: encuesta de ${nombrarMes(encuesta)}.`);
   }
+}
+
+// El IPC siguiente siempre está en el calendario oficial: unos días sin fecha es que el .ics
+// cambió de formato o dejó de traerlo (ver `scripts/proximo-ipc.ts`). La línea del sitio sale
+// igual, sin fecha; esto sólo avisa. Puede dar un falso rojo a fin de año si INDEC publica tarde
+// el calendario del año siguiente: se confirma mirando el calendario de difusión de INDEC.
+const sinFechaDesde = leer<{ sin_fecha_desde?: string | null }>("proximo-ipc.json").sin_fecha_desde;
+if (sinFechaDesde != null && (typeof sinFechaDesde !== "string" || !/^\d{4}-\d{2}-\d{2}$/.test(sinFechaDesde))) {
+  atrasados.push(`proximo-ipc.json trae un sin_fecha_desde inválido: "${String(sinFechaDesde)}"`);
+} else if (typeof sinFechaDesde === "string" && Date.now() - Date.parse(`${sinFechaDesde}T03:00:00Z`) > DIAS_SIN_FECHA * 86_400_000) {
+  atrasados.push(
+    `la fecha del próximo IPC no sale del calendario del MCP desde el ${sinFechaDesde} ` +
+      "(proximo-ipc.json): la calculadora muestra la línea sin fecha",
+  );
 }
 
 if (atrasados.length > 0) {

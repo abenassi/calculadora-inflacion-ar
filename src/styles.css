@@ -532,6 +532,14 @@ button:focus-visible {
   color: var(--text-secondary);
 }
 
+/* La línea del próximo IPC: una nota, no un banner. Que no compita con el resultado. */
+.proximo-ipc {
+  margin: 0;
+  font-size: 0.9rem;
+  color: var(--text-secondary);
+  overflow-wrap: anywhere;
+}
+
 .badge {
   margin: 0;
   font-size: 0.8rem;

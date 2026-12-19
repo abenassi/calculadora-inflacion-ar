@@ -32,6 +32,8 @@ import { mismoContenido } from "./mismo-contenido.js";
 import { recortarRepresentable } from "./recorte-representable.js";
 import { ARCHIVO_CONSERVADOS, type IndiceConservado } from "./indices-conservados.js";
 import { ultimoCambioEn } from "./ultimo-cambio.js";
+import { armarArchivoProximoIpc, traerProximoIpc, type ArchivoProximoIpc } from "./proximo-ipc.js";
+import { hoyEnBuenosAires } from "../src/ui/proximo-ipc.js";
 
 const RAIZ = resolve(dirname(fileURLToPath(import.meta.url)), "..");
 // Vive bajo `public/` porque Vite sirve ese directorio en la raíz del sitio: así el
@@ -698,6 +700,33 @@ async function main(): Promise<void> {
   }
 
   await construirCatalogo(ipc);
+
+  // La fecha del próximo IPC, del calendario oficial del MCP. No es una serie: no lleva
+  // `actualizado` (así `ultimoCambioEn` lo ignora) ni pasa por `escribirSiMejora`, porque quedar
+  // sin fecha es un resultado válido (la línea sale sin fecha) y no un snapshot que encoge.
+  const rutaProximo = resolve(DIR_DATOS, "proximo-ipc.json");
+  const textoAnterior = await readFile(rutaProximo, "utf8").catch((e: NodeJS.ErrnoException) => {
+    if (e.code === "ENOENT") return "";
+    throw e;
+  });
+  const leerJsonOVacio = (texto: string): unknown => {
+    try {
+      return texto ? (JSON.parse(texto) as unknown) : null;
+    } catch {
+      console.warn("::warning::proximo-ipc.json estaba roto: se rearma desde cero");
+      return null;
+    }
+  };
+  const hoyBA = hoyEnBuenosAires();
+  const proximoIpc: ArchivoProximoIpc = armarArchivoProximoIpc(
+    leerJsonOVacio(textoAnterior),
+    await traerProximoIpc(hoyBA),
+    ipc.ultimo_oficial,
+    hoyBA,
+  );
+  const textoProximo = `${JSON.stringify(proximoIpc, null, 2)}\n`;
+  if (textoAnterior !== textoProximo) await writeFile(rutaProximo, textoProximo, "utf8");
+  console.log(`  próximo IPC: ${proximoIpc.proximo ? `${proximoIpc.proximo.mes} el ${proximoIpc.proximo.fecha}` : "sin fecha"}`);
 
   // Va último: `actualizado` se lee de los archivos ya escritos, y es el cambio más reciente
   // de cualquier serie, no el del IPC nacional (ver `ultimoCambio`). Se compara con la fecha
