@@ -5,7 +5,7 @@ oficial con una estimación**.
 
 🔗 **[inflacion.mymcps.dev](https://inflacion.mymcps.dev)**
 
-Datos vía **[Argentina Data MCP](https://argentinadata.mymcps.dev)** — INDEC y BCRA,
+Datos vía **[Argentina Data MCP](https://argdata.com.ar)** — INDEC y BCRA,
 desde enero de 1990.
 
 ## Por qué existe
