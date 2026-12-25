@@ -157,6 +157,10 @@ npm run build      # build de producción + páginas por año + sitemap
 npm run snapshot   # baja los datos (necesita ARGENTINA_DATA_API_KEY)
 ```
 
+Para desarrollar no hace falta la clave: los datos ya vienen en el repo. Sólo `npm run snapshot` la
+usa, y la lee de una variable de entorno de tu terminal; nunca la escribas en un archivo que se
+commitea.
+
 ### Estructura
 
 ```
@@ -201,17 +205,31 @@ mirá el otro ejemplo, **[Coyuntura agrícola](https://github.com/abenassi/coyun
 ([agro.mymcps.dev](https://agro.mymcps.dev)): no tiene backend ni key propia, cada
 visitante entra con su cuenta de Argentina Data (OAuth) y las consultas salen de su cuota.
 
-### Los cuatro pasos
+### Los cinco pasos
 
-1. **Conseguí una key.** Escribinos desde [argentinadata.mymcps.dev](https://argentinadata.mymcps.dev).
-   Guardala como secret `ARGENTINA_DATA_API_KEY` en tu repo
-   (*Settings → Secrets and variables → Actions*).
+1. **Cargá tu clave como secreto.** Sale de tu panel, no hay que pedírsela a nadie:
+
+   - Entrá a [tu panel de Argentina Data](https://argentinadata.mymcps.dev/dashboard) con tu
+     cuenta de Google (si no tenés cuenta, se crea ahí; es gratis). En **Tu API Key**, apretá
+     *Copiar*.
+   - En tu repo de GitHub: *Settings → Secrets and variables → Actions → New repository secret*.
+     En *Name* poné `ARGENTINA_DATA_API_KEY`, en *Secret* pegá la clave y guardá con *Add secret*.
+
+   **Ese es el único lugar donde va.** No la pegues en el código, en un `.json`, en una variable
+   `VITE_*` (terminan en el JavaScript público) ni en el navegador: el repo y el sitio son
+   públicos, y quien la copie gasta tu cuota. Si se te escapó, apretá *Regenerar key* en el panel,
+   que anula la anterior, y actualizá el secreto. *Use this template* no copia los secretos, así
+   que la primera corrida del snapshot en tu repo queda en rojo hasta que cargues el tuyo.
+
+   Con una cuenta gratuita, cargá el secreto recién después del paso 3: el pipeline original gasta
+   más que la cuota de un día.
 
 2. **Elegí tu serie.** Buscala con la tool `series_search` desde cualquier agente
    conectado al MCP, o mirá el catálogo. Anotate el `serie_id`.
 
 3. **Cambiá el pipeline.** En `scripts/fetch-snapshot.ts` están los IDs arriba de
-   todo. Reemplazalos por el tuyo y ajustá qué escribe en `public/data/`. Si tu serie
+   todo (los índices provinciales y el CPI de EE. UU. se declaran en `scripts/indices-declarados.ts`
+   y `scripts/indices-secundarios-declarados.ts`). Reemplazalos por el tuyo y ajustá qué escribe en `public/data/`. Si tu serie
    es "un número por fecha" —la mayoría lo son— el resto del pipeline sirve tal cual,
    incluidas las protecciones: **el snapshot nunca puede encoger**, los tests corren
    contra los datos recién bajados antes de publicarlos, y no se commitea nada si los
@@ -219,6 +237,16 @@ visitante entra con su cuenta de Argentina Data (OAuth) y las consultas salen de
 
 4. **Escribí tu cálculo.** `src/engine/` es TypeScript puro, sin DOM ni red, y se
    testea solo. Es el único lugar que tenés que pensar de cero.
+
+5. **Publicalo.** En *Settings → Pages → Source* elegí **GitHub Actions**, borrá `public/CNAME`
+   (es el dominio de este sitio) y hacé push a `main`. Para bajar los datos sin esperar a la
+   corrida diaria: *Actions → Actualizar snapshot de datos → Run workflow*.
+
+**Cuánta cuota gasta.** Cada serie es una consulta por corrida. El plan gratuito trae 20 por día,
+100 por semana y 300 por mes: alcanza para unas 10 series todos los días. El pipeline de esta
+calculadora, tal como viene, hace unas 25, por eso con una cuenta gratuita hay que recortarlo a tus
+series (paso 3) antes de cargar la clave. Además de la corrida diaria, cada push a `main` que toque
+`scripts/`, `src/engine/` o `tests/` corre el snapshot y gasta lo mismo.
 
 ### Lo que te podés llevar sin tocar
 
@@ -259,7 +287,7 @@ arma el JS y en `index.html` no existe, así que un revisor que sólo lee el dif
 sospechas con tono de certeza. Para que los agentes se registren hay que abrir el asistente
 **adentro de este directorio**, no en el padre.
 
-Si forkeás esto para otro dominio, **el patrón de los tres revisores y el loop se llevan
+Si copiás esto para otro dominio, **el patrón de los tres revisores y el loop se llevan
 tal cual**: cambiale la especialidad al primero y el oficio a la segunda; el de código y la
 mecánica del loop van casi sin tocar. `docs/decisiones/0007` cuenta por qué funciona, qué
 lo hace converger y qué reglas hay que respetar para que siga funcionando.
@@ -267,7 +295,7 @@ lo hace converger y qué reglas hay que respetar para que siga funcionando.
 ### El analytics no se copia prendido
 
 `src/ui/analytics.ts` sólo emite desde los hostnames listados en su mapa `SITIOS`. Tu
-fork, desplegado en cualquier otro lado o corriendo en `localhost`, **no manda nada**: no
+copia, desplegada en cualquier otro lado o corriendo en `localhost`, **no manda nada**: no
 hay red, no hay endpoint, no hay que acordarse de apagar nada ni pedir una key.
 
 Si querés el tuyo, agregá tu hostname al mapa y apuntá `ENDPOINT` a tu backend. El diseño
@@ -303,6 +331,9 @@ padrón de ARCA, precios de supermercados y más.
   }
 }
 ```
+
+Esa configuración va en tu programa (Claude, Cursor, el que uses), en tu máquina, y `TU_API_KEY` es la
+de [tu panel](https://argentinadata.mymcps.dev/dashboard). No la subas a un repo.
 
 ## Dominio
 
